@@ -65,5 +65,66 @@
       "url": "https://morth.nic.in/",
       "note": "Official road safety and motor vehicle information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "motorcycle-parking-security-and-helmet-storage-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "motorcycle parking stand",
+      "title": "Motorcycle Parking Guide: Security, Helmet Storage and Safe Access",
+      "description": "Find a suitable motorcycle parking area and check access, fee rules, security, helmet storage and safe vehicle collection.",
+      "intro": "A motorcycle parking pin identifies a possible parking location, not a guarantee of space, security or permitted overnight storage. Check the entry, posted rules and any attendant process, and secure the motorcycle before leaving it.",
+      "sections": [
+        {
+          "heading": "Choose a permitted and stable parking space",
+          "body": "Use marked bays and stable ground, and avoid blocking ramps, footpaths, shop entrances or emergency access. Check whether the parking area accepts two-wheelers and whether a time limit applies. For crowded sites, choose a place where the motorcycle can be moved without trapping other vehicles.",
+          "points": [
+            "Use a designated two-wheeler bay where available.",
+            "Avoid blocking pedestrian paths or emergency access.",
+            "Check ground stability and space for safe manoeuvring."
+          ]
+        },
+        {
+          "heading": "Secure the motorcycle and belongings",
+          "body": "Use the steering lock and an additional suitable lock where practical. Remove valuables and take the helmet with you unless a secure storage facility is explicitly provided. Do not assume that an attendant, camera or map pin means the vehicle is insured against theft or damage.",
+          "points": [
+            "Use the steering lock and a suitable additional lock.",
+            "Take valuables and removable accessories with you.",
+            "Confirm any helmet-storage facility and its rules."
+          ]
+        },
+        {
+          "heading": "Check fees, access and collection",
+          "body": "Parking fees, overnight rules and access hours vary by operator and location. Read the displayed terms and keep the ticket or digital receipt. Before collecting the motorcycle, check the surroundings and look for visible damage, then report an issue to the operator promptly.",
+          "points": [
+            "Confirm the rate, time limit and overnight rules.",
+            "Keep the ticket or payment proof until collection.",
+            "Check the motorcycle before leaving the facility."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does a motorcycle parking listing mean parking is free?",
+          "a": "No. Fees and restrictions vary. Check the posted conditions or ask the operator before leaving the vehicle."
+        },
+        {
+          "q": "Can I leave my helmet at a parking stand?",
+          "a": "Only when the facility explicitly offers secure helmet storage. Otherwise, take it with you."
+        },
+        {
+          "q": "Is an attendant parking area guaranteed to be theft-proof?",
+          "a": "No. Confirm the operator's responsibility and terms; use your own locks and keep valuables secure."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Road Transport and Highways",
+          "url": "https://morth.nic.in/",
+          "note": "Official road safety and motor vehicle information."
+        }
+      ]
+    }
   ]
 }
